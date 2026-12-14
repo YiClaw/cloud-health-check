@@ -1,0 +1,9 @@
+[
+  {"period": "2026-11", "currency": "CNY", "amount": "1250.50"},
+  {"period": "2026-11", "currency": "CNY", "amount": "380.00"},
+  {"period": "2026-11", "currency": "USD", "amount": "120.75"},
+  {"period": "2026-12", "currency": "CNY", "amount": "-95.00"},
+  {"period": "2026-12", "currency": "CNY", "amount": "2040.25"},
+  {"period": "2026-12", "currency": "USD", "amount": "88.40"},
+  {"period": "2026-12", "currency": "CNY", "amount": "invalid"}
+]
