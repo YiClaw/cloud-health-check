@@ -4,8 +4,10 @@
 ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
 ![Version](https://img.shields.io/badge/version-1.0.0-orange.svg)
 
-> 把导出的云账单 / 资源清单 / 监控材料，变成可核对、不越界的成本分析与运维文档。
+> 把导出的监控告警 / 故障复盘 / SOP/IaC / 资源清单 / 云账单，变成可核对、不越界的排障流程、应急预案、容灾演练、运维 SOP、健康巡检与成本分析文档。
 > **不连云 API、不需要密钥、不碰生产资源。**
+
+姊妹技能：[cloud-quote-master](https://github.com/YiClaw/cloud-quote-master)（云报价通）负责采购前实时询价出报价表；本技能负责采购后运营期的分析与文档。采购前用报价通、运营后用体检师，首尾衔接但不合并。
 
 ## 它能做什么
 
